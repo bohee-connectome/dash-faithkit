@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dash-faithkit"
+version = "0.0.0"
+description = "DASH (Deletion with Abstention over Split Halves): held-out deletion audits of feature-importance claims for EEG foundation models. Name reservation; first functional release pending."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "BSD-3-Clause"
+license-files = ["LICENSE"]
+authors = [{ name = "Bohee Lee" }]
+keywords = ["eeg", "foundation models", "interpretability", "faithfulness", "deletion", "xai"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/bohee-connectome/dash-faithkit"
+
+[tool.setuptools.packages.find]
+where = ["src"]

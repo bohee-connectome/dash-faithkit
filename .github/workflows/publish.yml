@@ -1,0 +1,40 @@
+# Publish to PyPI with Trusted Publishing (OIDC). No API token is stored.
+# Runs only when a GitHub Release is published. The PyPI side is registered
+# with owner=bohee-connectome, repo=dash-faithkit, workflow=publish.yml,
+# environment=pypi.
+name: Publish to PyPI
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv build
+      - name: Check name and version match the release tag
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          ls dist
+          test -f "dist/dash_faithkit-${tag}.tar.gz" || {
+            echo "expected dist/dash_faithkit-${tag}.tar.gz for tag ${GITHUB_REF_NAME}"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@release/v1
