@@ -1,0 +1,6 @@
+metric,single_feature_occlusion,exact_shap,gradient_saliency
+Same modal top-1 as DASH (of 106),106,88,39
+Selection supported under held-out deletion test (of 106),61,63,54
+Confirmed on DASH-supported primary feature (of 61 supported),61,55,19
+Supported on a feature other than DASH top-1 (of 106),0,3,26
+All three estimators name the same modal top-1 (of 106),32,32,32

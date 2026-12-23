@@ -1,7 +1,8 @@
-# Publish to PyPI with Trusted Publishing (OIDC). No API token is stored.
-# Runs only when a GitHub Release is published. The PyPI side is registered
-# with owner=bohee-connectome, repo=dash-faithkit, workflow=publish.yml,
-# environment=pypi.
+# Publish to PyPI via OIDC Trusted Publishing (no stored API token).
+# Publishing a GitHub Release (for example: `gh release create v0.1.0`) triggers
+# this workflow (`on: release: types: [published]`) and uploads the built wheel
+# and sdist to PyPI when PyPI OIDC Trusted Publishing is configured for
+# `bohee-connectome/dash-faithkit` (workflow=`publish.yml`, environment=`pypi`).
 name: Publish to PyPI
 
 on:

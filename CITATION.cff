@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "dash-faithkit: Deletion with Abstention over Split Halves (DASH)"
+message: "If you use dash-faithkit in your research, please cite the software and associated manuscript below."
+type: software
+authors:
+  - family-names: Lee
+    given-names: Bohee
+    orcid: "https://orcid.org/0000-0002-4909-0145"
+    affiliation: "Department of Brain and Cognitive Sciences, Seoul National University"
+  - family-names: Cha
+    given-names: Jiook
+    orcid: "https://orcid.org/0000-0002-5314-7992"
+    affiliation: "Department of Brain and Cognitive Sciences, Department of Psychology, and Interdisciplinary Program in Artificial Intelligence, Seoul National University"
+repository-code: "https://github.com/bohee-connectome/dash-faithkit"
+url: "https://pypi.org/project/dash-faithkit/"
+license: BSD-3-Clause
+version: 0.1.0
+date-released: "2026-12-21"
+keywords:
+  - EEG
+  - brain foundation models
+  - interpretability
+  - faithfulness
+  - counterfactual deletion
+  - abstention
+preferred-citation:
+  type: article
+  title: "High accuracy does not imply reliance on neural signals in brain foundation models"
+  authors:
+    - family-names: Lee
+      given-names: Bohee
+      orcid: "https://orcid.org/0000-0002-4909-0145"
+    - family-names: Cha
+      given-names: Jiook
+      orcid: "https://orcid.org/0000-0002-5314-7992"
+  year: 2026

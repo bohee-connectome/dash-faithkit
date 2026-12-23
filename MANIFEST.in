@@ -1,0 +1,12 @@
+include LICENSE
+include CITATION.cff
+include README.md
+include pyproject.toml
+include examples/*.py
+include scripts/*.py
+include configs/*.md
+include tables/README.md
+include tables/*.csv
+include tables/*.npz
+include tests/*.py
+recursive-include src/dash_faithkit *.py *.json

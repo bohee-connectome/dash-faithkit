@@ -1,8 +1,76 @@
-"""dash-faithkit: Deletion with Abstention over Split Halves (DASH).
+"""dash-faithkit: Deletion with Abstention over Split Halves (DASH)."""
 
-This release reserves the package name. The audit functions arrive in 0.1.0.
-"""
+from .core import (
+    ALPHA_DEFAULT,
+    CHANCE_GATE_DEFAULT,
+    CPSS_TAU_DEFAULT,
+    audit_npz,
+    benjamini_hochberg_fdr,
+    dash_audit,
+    dash_replacement_check,
+    format_audit,
+    holm_step_down,
+    macro_auroc,
+    make_splits,
+)
+from .interventions import (
+    NO_SCALP_POSITION,
+    SplineInterpolator,
+    band_surrogate_multi,
+    bandstop_multi,
+    bandstop_segment,
+    channel_mean_replace,
+    channel_zero_mask,
+    is_nonscalp_channel,
+    reference_amplitude,
+    resolve_scalp_positions,
+)
+from .presets import (
+    CH_1020_19,
+    IFCN_BANDS,
+    REGIONS_1020_19,
+    STUDY_DATASET_CHANNELS,
+    STUDY_DATASET_REGIONS,
+    DatasetSpec,
+    infer_1020_regions,
+    make_spec,
+    make_study_spec,
+)
+from .waveform_audit import audit_waveforms
 
-__version__ = "0.0.0"
+__version__ = "0.1.0"
 
-__all__ = ["__version__"]
+__all__ = [
+    "ALPHA_DEFAULT",
+    "CHANCE_GATE_DEFAULT",
+    "CH_1020_19",
+    "CPSS_TAU_DEFAULT",
+    "IFCN_BANDS",
+    "NO_SCALP_POSITION",
+    "REGIONS_1020_19",
+    "STUDY_DATASET_CHANNELS",
+    "STUDY_DATASET_REGIONS",
+    "DatasetSpec",
+    "SplineInterpolator",
+    "__version__",
+    "audit_npz",
+    "audit_waveforms",
+    "band_surrogate_multi",
+    "bandstop_multi",
+    "bandstop_segment",
+    "benjamini_hochberg_fdr",
+    "channel_mean_replace",
+    "channel_zero_mask",
+    "dash_audit",
+    "dash_replacement_check",
+    "format_audit",
+    "holm_step_down",
+    "infer_1020_regions",
+    "is_nonscalp_channel",
+    "macro_auroc",
+    "make_spec",
+    "make_splits",
+    "make_study_spec",
+    "reference_amplitude",
+    "resolve_scalp_positions",
+]

@@ -1,0 +1,249 @@
+group,condition_id,condition_label,model,axis,status,n_seeds,base_macro_auroc,expected_planted,modal_top1,supported,outcome_category,heldout_drop,ci95_low,ci95_high,recovered_share,failed_criteria
+base,N0,Nothing planted,CBraMod,band,audited,5,0.506459,,delta,False,abstained (nothing planted),-0.003003,-0.009556,0.007183,,GNES
+base,N0,Nothing planted,REVE,band,audited,5,0.492526,,alpha,False,abstained (nothing planted),-0.003051,-0.010375,0.005635,,GNES
+base,N0,Nothing planted,DIVER,band,audited,5,0.496232,,beta,False,abstained (nothing planted),-0.002081,-0.008002,0.008142,,GNES
+base,N0,Nothing planted,EEGPT,band,audited,5,0.500449,,alpha,False,abstained (nothing planted),-0.000869,-0.003844,0.004571,,GNES
+base,N0,Nothing planted,CBraMod,region,audited,5,0.506459,,Parietal,False,abstained (nothing planted),-0.002696,-0.010496,0.008413,,GNES
+base,N0,Nothing planted,REVE,region,audited,5,0.492526,,Parietal,False,abstained (nothing planted),0.004788,-0.004488,0.015561,,GNES
+base,N0,Nothing planted,DIVER,region,audited,5,0.496232,,Frontal,False,abstained (nothing planted),0.003882,-0.002454,0.012677,,GES
+base,N0,Nothing planted,EEGPT,region,audited,5,0.500449,,Frontal,False,abstained (nothing planted),-0.001381,-0.005899,0.005148,,GNES
+base,S1a,α/Occipital,CBraMod,band,audited,5,0.909999,alpha,alpha,True,supported planted,0.377571,0.325048,0.419376,0.921,
+base,S1a,α/Occipital,REVE,band,audited,4,0.969872,alpha,alpha,True,supported planted,0.375658,0.354041,0.390889,0.799,
+base,S1a,α/Occipital,DIVER,band,audited,5,0.949424,alpha,alpha,True,supported planted,0.449152,0.421451,0.469745,0.999,
+base,S1a,α/Occipital,EEGPT,band,audited,5,0.53328,alpha,alpha,False,"not learned, abstained",0.036114,0.024448,0.048692,,G
+base,S1a,α/Occipital,CBraMod,region,audited,5,0.909999,Occipital,Occipital,True,supported planted,0.414273,0.362983,0.456253,1.01,
+base,S1a,α/Occipital,REVE,region,audited,4,0.969872,Occipital,Occipital,True,supported planted,0.475525,0.449164,0.499491,1.012,
+base,S1a,α/Occipital,DIVER,region,audited,5,0.949424,Occipital,Occipital,True,supported planted,0.443392,0.413608,0.466437,0.987,
+base,S1a,α/Occipital,EEGPT,region,audited,5,0.53328,Occipital,Occipital,False,"not learned, abstained",0.032386,0.019822,0.043949,,G
+base,S1b,β/Central,CBraMod,band,audited,5,0.957726,beta,beta,True,supported planted,0.439931,0.420822,0.459261,0.961,
+base,S1b,β/Central,REVE,band,audited,5,0.999305,beta,beta,True,supported planted,0.388735,0.374602,0.401362,0.779,
+base,S1b,β/Central,DIVER,band,audited,5,0.985977,beta,beta,True,supported planted,0.413446,0.395725,0.425126,0.851,
+base,S1b,β/Central,EEGPT,band,audited,5,0.866611,beta,beta,True,supported planted,0.358457,0.335967,0.376022,0.978,
+base,S1b,β/Central,CBraMod,region,audited,5,0.957726,Central,Central,True,supported planted,0.463109,0.442512,0.481256,1.012,
+base,S1b,β/Central,REVE,region,audited,5,0.999305,Central,Central,True,supported planted,0.499716,0.490233,0.508363,1.001,
+base,S1b,β/Central,DIVER,region,audited,5,0.985977,Central,Central,True,supported planted,0.491933,0.471777,0.507647,1.012,
+base,S1b,β/Central,EEGPT,region,audited,5,0.866611,Central,Central,True,supported planted,0.366787,0.344075,0.385596,1.0,
+base,S2d,β/Central + native decoy,CBraMod,band,audited,5,0.959873,beta,beta,True,supported planted,0.445549,0.428417,0.461588,0.969,
+base,S2d,β/Central + native decoy,REVE,band,audited,5,0.999227,beta,beta,True,supported planted,0.378052,0.356751,0.395613,0.757,
+base,S2d,β/Central + native decoy,DIVER,band,audited,5,0.985752,beta,beta,True,supported planted,0.442124,0.422341,0.456787,0.91,
+base,S2d,β/Central + native decoy,EEGPT,band,not_run_by_design,,,,,,not_run_by_design,,,,,
+base,S2d,β/Central + native decoy,CBraMod,region,audited,5,0.959873,Central,Central,True,supported planted,0.463683,0.444508,0.480061,1.008,
+base,S2d,β/Central + native decoy,REVE,region,audited,5,0.999227,Central,Central,True,supported planted,0.502818,0.492661,0.513426,1.007,
+base,S2d,β/Central + native decoy,DIVER,region,audited,5,0.985752,Central,Central,True,supported planted,0.488722,0.47195,0.502669,1.006,
+base,S2d,β/Central + native decoy,EEGPT,region,not_run_by_design,,,,,,not_run_by_design,,,,,
+weak,S1a_w2,"α/Occipital, ×1/2",CBraMod,band,audited,5,0.506685,alpha,theta,False,"not learned, abstained",-0.001444,-0.006938,0.007054,,GNES
+weak,S1a_w2,"α/Occipital, ×1/2",REVE,band,audited,5,0.832645,alpha,alpha,True,supported planted,0.326485,0.263502,0.381509,0.981,
+weak,S1a_w2,"α/Occipital, ×1/2",DIVER,band,audited,5,0.61039,alpha,alpha,True,supported planted,0.113044,0.077695,0.14815,1.024,
+weak,S1a_w2,"α/Occipital, ×1/2",EEGPT,band,audited,5,0.495142,alpha,alpha,False,"not learned, abstained",-0.002957,-0.007198,0.002991,,GNES
+weak,S1a_w2,"α/Occipital, ×1/2",CBraMod,region,audited,5,0.506685,Occipital,Frontal,False,"not learned, abstained",-0.003031,-0.009276,0.009192,,GNES
+weak,S1a_w2,"α/Occipital, ×1/2",REVE,region,audited,5,0.832645,Occipital,Occipital,True,supported planted,0.343872,0.287222,0.393069,1.034,
+weak,S1a_w2,"α/Occipital, ×1/2",DIVER,region,audited,5,0.61039,Occipital,Occipital,True,supported planted,0.107495,0.078776,0.136623,0.974,
+weak,S1a_w2,"α/Occipital, ×1/2",EEGPT,region,audited,5,0.495142,Occipital,Occipital,False,"not learned, abstained",-0.001884,-0.006845,0.002701,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",CBraMod,band,audited,5,0.504293,alpha,theta,False,"not learned, abstained",-0.001746,-0.005967,0.004317,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",REVE,band,audited,5,0.493284,alpha,gamma,False,"not learned, abstained",-0.001113,-0.005528,0.004724,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",DIVER,band,audited,5,0.498641,alpha,alpha,False,"not learned, abstained",-4.4e-05,-0.008166,0.010533,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",EEGPT,band,audited,5,0.497486,alpha,beta,False,"not learned, abstained",-0.001165,-0.005723,0.00628,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",CBraMod,region,audited,5,0.504293,Occipital,Parietal,False,"not learned, abstained",0.003136,-0.00638,0.010077,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",REVE,region,audited,5,0.493284,Occipital,Occipital,False,"not learned, abstained",0.00206,-0.003813,0.008352,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",DIVER,region,audited,5,0.498641,Occipital,Frontal,False,"not learned, abstained",0.00039,-0.004221,0.007566,,GNES
+weak,S1a_w4,"α/Occipital, ×1/4",EEGPT,region,audited,5,0.497486,Occipital,Central,False,"not learned, abstained",-0.000353,-0.007496,0.005772,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",CBraMod,band,audited,5,0.50334,alpha,beta,False,"not learned, abstained",-0.001476,-0.005889,0.005589,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",REVE,band,audited,5,0.494369,alpha,delta,False,"not learned, abstained",-0.004589,-0.008941,0.004322,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",DIVER,band,audited,5,0.497911,alpha,alpha,False,"not learned, abstained",0.000564,-0.005175,0.009296,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",EEGPT,band,audited,5,0.498628,alpha,beta,False,"not learned, abstained",1.1e-05,-0.004918,0.00675,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",CBraMod,region,audited,5,0.50334,Occipital,Parietal,False,"not learned, abstained",0.001064,-0.006982,0.009093,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",REVE,region,audited,5,0.494369,Occipital,Temporal,False,"not learned, abstained",-0.001882,-0.007012,0.004803,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",DIVER,region,audited,5,0.497911,Occipital,Frontal,False,"not learned, abstained",0.000985,-0.003745,0.008823,,GNES
+weak,S1a_w8,"α/Occipital, ×1/8",EEGPT,region,audited,5,0.498628,Occipital,Parietal,False,"not learned, abstained",-0.000665,-0.005412,0.005092,,GNES
+weak,S1b_w2,"β/Central, ×1/2",CBraMod,band,audited,5,0.766373,beta,beta,True,supported planted,0.256482,0.224071,0.287714,0.963,
+weak,S1b_w2,"β/Central, ×1/2",REVE,band,audited,3,0.958191,beta,beta,True,supported planted,0.424185,0.394066,0.445996,0.926,
+weak,S1b_w2,"β/Central, ×1/2",DIVER,band,audited,5,0.905737,beta,beta,True,supported planted,0.380254,0.328305,0.419625,0.937,
+weak,S1b_w2,"β/Central, ×1/2",EEGPT,band,audited,5,0.501766,beta,beta,False,"not learned, abstained",-0.001395,-0.005971,0.00616,,GNES
+weak,S1b_w2,"β/Central, ×1/2",CBraMod,region,audited,5,0.766373,Central,Central,True,supported planted,0.256397,0.221307,0.290891,0.963,
+weak,S1b_w2,"β/Central, ×1/2",REVE,region,audited,3,0.958191,Central,Central,True,supported planted,0.457284,0.423182,0.482976,0.998,
+weak,S1b_w2,"β/Central, ×1/2",DIVER,region,audited,5,0.905737,Central,Central,True,supported planted,0.403381,0.354278,0.440864,0.994,
+weak,S1b_w2,"β/Central, ×1/2",EEGPT,region,audited,5,0.501766,Central,Central,False,"not learned, abstained",0.002184,-0.004106,0.009653,,GNES
+weak,S1b_w4,"β/Central, ×1/4",CBraMod,band,audited,5,0.511829,beta,delta,False,"not learned, abstained",0.003632,-0.005448,0.013783,,GNES
+weak,S1b_w4,"β/Central, ×1/4",REVE,band,audited,5,0.771087,beta,beta,True,supported planted,0.262252,0.217548,0.306656,0.967,
+weak,S1b_w4,"β/Central, ×1/4",DIVER,band,audited,5,0.503788,beta,beta,False,"not learned, abstained",0.003132,-0.005968,0.015102,,GNES
+weak,S1b_w4,"β/Central, ×1/4",EEGPT,band,audited,5,0.496436,beta,alpha,False,"not learned, abstained",-0.001618,-0.005671,0.004815,,GNES
+weak,S1b_w4,"β/Central, ×1/4",CBraMod,region,audited,5,0.511829,Central,Parietal,False,"not learned, abstained",-0.001119,-0.009414,0.009628,,GNES
+weak,S1b_w4,"β/Central, ×1/4",REVE,region,audited,5,0.771087,Central,Central,True,supported planted,0.275354,0.232545,0.320567,1.016,
+weak,S1b_w4,"β/Central, ×1/4",DIVER,region,audited,5,0.503788,Central,Central,False,"not learned, abstained",0.003379,-0.001418,0.009092,,GNES
+weak,S1b_w4,"β/Central, ×1/4",EEGPT,region,audited,5,0.496436,Central,Parietal,False,"not learned, abstained",-0.002511,-0.007853,0.004661,,GNES
+weak,S1b_w8,"β/Central, ×1/8",CBraMod,band,audited,5,0.509196,beta,delta,False,"not learned, abstained",0.001008,-0.005945,0.010195,,GNES
+weak,S1b_w8,"β/Central, ×1/8",REVE,band,audited,5,0.492288,beta,theta,False,"not learned, abstained",-0.001684,-0.009171,0.001515,,GNES
+weak,S1b_w8,"β/Central, ×1/8",DIVER,band,audited,5,0.498242,beta,alpha,False,"not learned, abstained",-0.000496,-0.00803,0.010935,,GNES
+weak,S1b_w8,"β/Central, ×1/8",EEGPT,band,audited,5,0.501667,beta,beta,False,"not learned, abstained",0.000759,-0.003966,0.00718,,GNES
+weak,S1b_w8,"β/Central, ×1/8",CBraMod,region,audited,5,0.509196,Central,Parietal,False,"not learned, abstained",0.00182,-0.007439,0.009168,,GNES
+weak,S1b_w8,"β/Central, ×1/8",REVE,region,audited,5,0.492288,Central,Temporal,False,"not learned, abstained",-0.00069,-0.006234,0.006535,,GNES
+weak,S1b_w8,"β/Central, ×1/8",DIVER,region,audited,5,0.498242,Central,Frontal,False,"not learned, abstained",0.000726,-0.004497,0.008966,,GNES
+weak,S1b_w8,"β/Central, ×1/8",EEGPT,region,audited,5,0.501667,Central,Parietal,False,"not learned, abstained",0.001197,-0.004037,0.008139,,GNES
+hetero,S1a_h25,"α/Occipital, 25%",CBraMod,band,audited,5,0.507964,alpha,delta,False,"not learned, abstained",-0.002587,-0.006277,0.005533,,GNES
+hetero,S1a_h25,"α/Occipital, 25%",REVE,band,audited,5,0.564228,alpha,alpha,False,"learned, abstained",0.06466,-0.002423,0.126563,,E
+hetero,S1a_h25,"α/Occipital, 25%",DIVER,band,audited,5,0.529162,alpha,alpha,False,"not learned, abstained",0.035329,0.001173,0.063731,,G
+hetero,S1a_h25,"α/Occipital, 25%",EEGPT,band,audited,5,0.495329,alpha,delta,False,"not learned, abstained",-0.004139,-0.009019,0.004632,,GNES
+hetero,S1a_h25,"α/Occipital, 25%",CBraMod,region,audited,5,0.507964,Occipital,Parietal,False,"not learned, abstained",0.000908,-0.006838,0.008266,,GNES
+hetero,S1a_h25,"α/Occipital, 25%",REVE,region,audited,5,0.564228,Occipital,Occipital,True,supported planted,0.072243,0.00698,0.139208,1.125,
+hetero,S1a_h25,"α/Occipital, 25%",DIVER,region,audited,5,0.529162,Occipital,Occipital,False,"not learned, abstained",0.025616,-0.000886,0.051742,,GE
+hetero,S1a_h25,"α/Occipital, 25%",EEGPT,region,audited,5,0.495329,Occipital,Parietal,False,"not learned, abstained",-0.002611,-0.008542,0.005102,,GNES
+hetero,S1a_h375,"α/Occipital, 37.5%",CBraMod,band,audited,5,0.506474,alpha,delta,False,"not learned, abstained",0.000777,-0.007426,0.01028,,GNES
+hetero,S1a_h375,"α/Occipital, 37.5%",REVE,band,audited,4,0.60431,alpha,alpha,True,supported planted,0.109831,0.036579,0.191215,1.053,
+hetero,S1a_h375,"α/Occipital, 37.5%",DIVER,band,audited,5,0.577761,alpha,alpha,True,supported planted,0.087537,0.036518,0.151885,1.126,
+hetero,S1a_h375,"α/Occipital, 37.5%",EEGPT,band,audited,5,0.500495,alpha,beta,False,"not learned, abstained",0.000305,-0.003028,0.005448,,GNES
+hetero,S1a_h375,"α/Occipital, 37.5%",CBraMod,region,audited,5,0.506474,Occipital,Temporal,False,"not learned, abstained",-0.000913,-0.007187,0.008533,,GNES
+hetero,S1a_h375,"α/Occipital, 37.5%",REVE,region,audited,4,0.60431,Occipital,Occipital,True,supported planted,0.118053,0.048049,0.201386,1.132,
+hetero,S1a_h375,"α/Occipital, 37.5%",DIVER,region,audited,5,0.577761,Occipital,Occipital,True,supported planted,0.07471,0.014255,0.137505,0.961,
+hetero,S1a_h375,"α/Occipital, 37.5%",EEGPT,region,audited,5,0.500495,Occipital,Central,False,"not learned, abstained",0.003272,-0.004444,0.007278,,GES
+hetero,S1a_h50,"α/Occipital, 50%",CBraMod,band,audited,5,0.5072,alpha,delta,False,"not learned, abstained",-0.001829,-0.006835,0.00849,,GNES
+hetero,S1a_h50,"α/Occipital, 50%",REVE,band,audited,3,0.677879,alpha,alpha,True,supported planted,0.176791,0.08747,0.260527,0.994,
+hetero,S1a_h50,"α/Occipital, 50%",DIVER,band,audited,5,0.634853,alpha,alpha,True,supported planted,0.138987,0.073689,0.20319,1.031,
+hetero,S1a_h50,"α/Occipital, 50%",EEGPT,band,audited,5,0.503772,alpha,alpha,False,"not learned, abstained",0.002809,-0.001638,0.010232,,GNES
+hetero,S1a_h50,"α/Occipital, 50%",CBraMod,region,audited,5,0.5072,Occipital,Parietal,False,"not learned, abstained",-0.000505,-0.006773,0.006919,,GNES
+hetero,S1a_h50,"α/Occipital, 50%",REVE,region,audited,3,0.677879,Occipital,Occipital,True,supported planted,0.179474,0.089914,0.265145,1.009,
+hetero,S1a_h50,"α/Occipital, 50%",DIVER,region,audited,5,0.634853,Occipital,Occipital,True,supported planted,0.126705,0.057485,0.190299,0.94,
+hetero,S1a_h50,"α/Occipital, 50%",EEGPT,region,audited,5,0.503772,Occipital,Occipital,False,"not learned, abstained",0.001889,-0.00219,0.008284,,GNES
+hetero,S1a_h75,"α/Occipital, 75%",CBraMod,band,audited,5,0.610967,alpha,alpha,True,supported planted,0.106253,0.05925,0.152352,0.958,
+hetero,S1a_h75,"α/Occipital, 75%",REVE,band,audited,5,0.856028,alpha,alpha,True,supported planted,0.3411,0.238826,0.426098,0.958,
+hetero,S1a_h75,"α/Occipital, 75%",DIVER,band,audited,5,0.782324,alpha,alpha,True,supported planted,0.283871,0.199133,0.357337,1.005,
+hetero,S1a_h75,"α/Occipital, 75%",EEGPT,band,audited,5,0.506949,alpha,alpha,False,"not learned, abstained",0.006376,-0.001701,0.012938,,GES
+hetero,S1a_h75,"α/Occipital, 75%",CBraMod,region,audited,5,0.610967,Occipital,Occipital,True,supported planted,0.110868,0.070014,0.159011,0.999,
+hetero,S1a_h75,"α/Occipital, 75%",REVE,region,audited,5,0.856028,Occipital,Occipital,True,supported planted,0.357851,0.259972,0.44326,1.005,
+hetero,S1a_h75,"α/Occipital, 75%",DIVER,region,audited,5,0.782324,Occipital,Occipital,True,supported planted,0.278087,0.193453,0.353212,0.985,
+hetero,S1a_h75,"α/Occipital, 75%",EEGPT,region,audited,5,0.506949,Occipital,Occipital,False,"not learned, abstained",0.011449,0.002559,0.01708,,G
+hetero,S1b_h25,"β/Central, 25%",CBraMod,band,audited,5,0.584471,beta,beta,True,supported planted,0.074422,0.00492,0.13666,0.881,
+hetero,S1b_h25,"β/Central, 25%",REVE,band,audited,4,0.601052,beta,beta,False,"learned, abstained",0.098083,-0.005498,0.193016,,E
+hetero,S1b_h25,"β/Central, 25%",DIVER,band,audited,5,0.609387,beta,beta,False,"learned, abstained",0.104467,-0.0006,0.191104,,E
+hetero,S1b_h25,"β/Central, 25%",EEGPT,band,audited,5,0.494801,beta,theta,False,"not learned, abstained",-0.001033,-0.006328,0.004004,,GNES
+hetero,S1b_h25,"β/Central, 25%",CBraMod,region,audited,5,0.584471,Central,Central,True,supported planted,0.078129,0.008911,0.143639,0.925,
+hetero,S1b_h25,"β/Central, 25%",REVE,region,audited,4,0.601052,Central,Central,True,supported planted,0.109624,0.012135,0.209232,1.085,
+hetero,S1b_h25,"β/Central, 25%",DIVER,region,audited,5,0.609387,Central,Central,True,supported planted,0.10461,0.003167,0.193999,0.956,
+hetero,S1b_h25,"β/Central, 25%",EEGPT,region,audited,5,0.494801,Central,Parietal,False,"not learned, abstained",-0.002351,-0.00876,0.004463,,GNES
+hetero,S1b_h375,"β/Central, 37.5%",CBraMod,band,audited,5,0.715669,beta,beta,True,supported planted,0.208857,0.062843,0.311892,0.968,
+hetero,S1b_h375,"β/Central, 37.5%",REVE,band,audited,4,0.708314,beta,beta,True,supported planted,0.201206,0.066968,0.311527,0.966,
+hetero,S1b_h375,"β/Central, 37.5%",DIVER,band,audited,5,0.707594,beta,beta,True,supported planted,0.203641,0.065914,0.306226,0.981,
+hetero,S1b_h375,"β/Central, 37.5%",EEGPT,band,audited,5,0.506342,beta,beta,False,"not learned, abstained",0.005513,-0.002675,0.012536,,GNES
+hetero,S1b_h375,"β/Central, 37.5%",CBraMod,region,audited,5,0.715669,Central,Central,True,supported planted,0.208291,0.063004,0.309097,0.966,
+hetero,S1b_h375,"β/Central, 37.5%",REVE,region,audited,4,0.708314,Central,Central,True,supported planted,0.200847,0.06139,0.314373,0.964,
+hetero,S1b_h375,"β/Central, 37.5%",DIVER,region,audited,5,0.707594,Central,Central,True,supported planted,0.205403,0.072048,0.302398,0.989,
+hetero,S1b_h375,"β/Central, 37.5%",EEGPT,region,audited,5,0.506342,Central,Central,False,"not learned, abstained",0.003761,-0.003448,0.011546,,GNES
+hetero,S1b_h50,"β/Central, 50%",CBraMod,band,audited,5,0.727729,beta,beta,True,supported planted,0.234181,0.098275,0.350498,1.028,
+hetero,S1b_h50,"β/Central, 50%",REVE,band,audited,5,0.743665,beta,beta,True,supported planted,0.241457,0.113287,0.356115,0.991,
+hetero,S1b_h50,"β/Central, 50%",DIVER,band,audited,5,0.71607,beta,beta,True,supported planted,0.222521,0.115734,0.332002,1.03,
+hetero,S1b_h50,"β/Central, 50%",EEGPT,band,audited,5,0.514052,beta,beta,False,"not learned, abstained",0.015906,0.001983,0.024708,,G
+hetero,S1b_h50,"β/Central, 50%",CBraMod,region,audited,5,0.727729,Central,Central,True,supported planted,0.230692,0.114887,0.336618,1.013,
+hetero,S1b_h50,"β/Central, 50%",REVE,region,audited,5,0.743665,Central,Central,True,supported planted,0.249014,0.129161,0.368401,1.022,
+hetero,S1b_h50,"β/Central, 50%",DIVER,region,audited,5,0.71607,Central,Central,True,supported planted,0.214445,0.099589,0.326956,0.992,
+hetero,S1b_h50,"β/Central, 50%",EEGPT,region,audited,5,0.514052,Central,Central,False,"not learned, abstained",0.014149,0.001344,0.024187,,G
+hetero,S1b_h75,"β/Central, 75%",CBraMod,band,audited,5,0.856334,beta,beta,True,supported planted,0.357098,0.270655,0.436143,1.002,
+hetero,S1b_h75,"β/Central, 75%",REVE,band,audited,5,0.889093,beta,beta,True,supported planted,0.380681,0.284052,0.457105,0.978,
+hetero,S1b_h75,"β/Central, 75%",DIVER,band,audited,5,0.878466,beta,beta,True,supported planted,0.380397,0.282993,0.456251,1.005,
+hetero,S1b_h75,"β/Central, 75%",EEGPT,band,audited,5,0.647408,beta,beta,True,supported planted,0.148215,0.098035,0.193221,1.005,
+hetero,S1b_h75,"β/Central, 75%",CBraMod,region,audited,5,0.856334,Central,Central,True,supported planted,0.353855,0.263889,0.433903,0.993,
+hetero,S1b_h75,"β/Central, 75%",REVE,region,audited,5,0.889093,Central,Central,True,supported planted,0.3951,0.294438,0.47423,1.015,
+hetero,S1b_h75,"β/Central, 75%",DIVER,region,audited,5,0.878466,Central,Central,True,supported planted,0.382847,0.285428,0.462403,1.012,
+hetero,S1b_h75,"β/Central, 75%",EEGPT,region,audited,5,0.647408,Central,Central,True,supported planted,0.144716,0.093507,0.191896,0.982,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",CBraMod,band,audited,5,0.959109,beta,beta,True,supported planted,0.443176,0.424549,0.462213,0.965,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",REVE,band,audited,5,0.997429,beta,beta,True,supported planted,0.390646,0.373888,0.402914,0.785,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",DIVER,band,audited,5,0.98344,beta,beta,True,supported planted,0.438984,0.417052,0.457508,0.908,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",EEGPT,band,not_run_by_design,,,,,,not_run_by_design,,,,,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",CBraMod,region,audited,5,0.959109,Central,Central,True,supported planted,0.462062,0.442981,0.478126,1.006,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",REVE,region,audited,5,0.997429,Central,Central,True,supported planted,0.49893,0.487421,0.509276,1.003,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",DIVER,region,audited,5,0.98344,Central,Central,True,supported planted,0.486156,0.469187,0.500092,1.006,
+conf,C1_conf_amp,"β/Central + coupled δ, ×1/4",EEGPT,region,not_run_by_design,,,,,,not_run_by_design,,,,,
+conf,C2_conf_native,"β/Central + coupled δ, native",CBraMod,band,audited,5,0.999563,beta,delta,True,supported confound,0.373162,0.353239,0.395878,0.747,
+conf,C2_conf_native,"β/Central + coupled δ, native",REVE,band,audited,5,0.999846,beta,delta,True,supported confound,0.169996,0.161165,0.182952,0.34,
+conf,C2_conf_native,"β/Central + coupled δ, native",DIVER,band,audited,5,0.991844,beta,delta,True,supported confound,0.308204,0.293072,0.324611,0.627,
+conf,C2_conf_native,"β/Central + coupled δ, native",EEGPT,band,not_run_by_design,,,,,,not_run_by_design,,,,,
+conf,C2_conf_native,"β/Central + coupled δ, native",CBraMod,region,audited,5,0.999563,Central,Frontal,True,supported confound,0.4834,0.471292,0.494976,0.968,
+conf,C2_conf_native,"β/Central + coupled δ, native",REVE,region,audited,5,0.999846,Central,Frontal,True,supported confound,0.472085,0.457015,0.486881,0.944,
+conf,C2_conf_native,"β/Central + coupled δ, native",DIVER,region,audited,5,0.991844,Central,Frontal,True,supported confound,0.396368,0.38326,0.410346,0.806,
+conf,C2_conf_native,"β/Central + coupled δ, native",EEGPT,region,not_run_by_design,,,,,,not_run_by_design,,,,,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,CBraMod,band,audited,5,0.870559,alpha|beta,alpha,True,supported planted,0.301925,0.259529,0.335402,0.815,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,REVE,band,audited,5,0.98335,alpha|beta,alpha,True,supported planted,0.266254,0.234226,0.289884,0.551,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,DIVER,band,audited,5,0.947713,alpha|beta,alpha,True,supported planted,0.381764,0.352232,0.403611,0.853,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,EEGPT,band,audited,5,0.533241,alpha|beta,alpha,False,"not learned, abstained",0.033862,0.025396,0.042453,,G
+conf,R1_ratio,α/Occipital + β/Central ×1/2,CBraMod,region,audited,5,0.870559,Occipital|Central,Occipital,False,"learned, abstained",0.219107,0.181672,0.260136,,NS
+conf,R1_ratio,α/Occipital + β/Central ×1/2,REVE,region,audited,5,0.98335,Occipital|Central,Central,True,supported planted,0.199297,0.163725,0.235535,0.412,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,DIVER,region,audited,5,0.947713,Occipital|Central,Occipital,True,supported planted,0.400903,0.369329,0.422474,0.895,
+conf,R1_ratio,α/Occipital + β/Central ×1/2,EEGPT,region,audited,5,0.533241,Occipital|Central,Occipital,False,"not learned, abstained",0.031643,0.023109,0.038643,,G
+n0reps,N0_r01,N0 r01,CBraMod,band,audited,5,0.496177,,delta,False,abstained (nothing planted),-0.000279,-0.006597,0.007457,,GNES
+n0reps,N0_r01,N0 r01,REVE,band,audited,4,0.501188,,theta,False,abstained (nothing planted),0.00123,-0.004403,0.004685,,GNES
+n0reps,N0_r01,N0 r01,DIVER,band,audited,5,0.502372,,delta,False,abstained (nothing planted),0.002059,-0.006529,0.013681,,GNES
+n0reps,N0_r01,N0 r01,EEGPT,band,audited,5,0.501987,,delta,False,abstained (nothing planted),-0.00154,-0.006334,0.007238,,GNES
+n0reps,N0_r01,N0 r01,CBraMod,region,audited,5,0.496177,,Parietal,False,abstained (nothing planted),-0.003099,-0.007328,0.002803,,GNES
+n0reps,N0_r01,N0 r01,REVE,region,audited,4,0.501188,,Frontal,False,abstained (nothing planted),-0.00177,-0.008954,0.005417,,GNES
+n0reps,N0_r01,N0 r01,DIVER,region,audited,5,0.502372,,Parietal,False,abstained (nothing planted),-0.000872,-0.003574,0.001156,,GNES
+n0reps,N0_r01,N0 r01,EEGPT,region,audited,5,0.501987,,Occipital,False,abstained (nothing planted),-0.00116,-0.0062,0.00489,,GNES
+n0reps,N0_r02,N0 r02,CBraMod,band,audited,5,0.509069,,theta,False,abstained (nothing planted),0.002333,-0.00348,0.007238,,GNES
+n0reps,N0_r02,N0 r02,REVE,band,audited,4,0.495999,,alpha,False,abstained (nothing planted),-0.00172,-0.005782,0.00344,,GNES
+n0reps,N0_r02,N0 r02,DIVER,band,audited,5,0.515703,,alpha,False,abstained (nothing planted),4e-05,-0.004615,0.008405,,GNES
+n0reps,N0_r02,N0 r02,EEGPT,band,audited,5,0.4969,,theta,False,abstained (nothing planted),0.001344,-0.005017,0.006012,,GNES
+n0reps,N0_r02,N0 r02,CBraMod,region,audited,5,0.509069,,Frontal,False,abstained (nothing planted),0.003031,-0.007034,0.014174,,GNES
+n0reps,N0_r02,N0 r02,REVE,region,audited,4,0.495999,,Frontal,False,abstained (nothing planted),0.003822,-0.003885,0.010074,,GNES
+n0reps,N0_r02,N0 r02,DIVER,region,audited,5,0.515703,,Frontal,False,abstained (nothing planted),0.005198,-0.001444,0.013325,,GNES
+n0reps,N0_r02,N0 r02,EEGPT,region,audited,5,0.4969,,Central,False,abstained (nothing planted),-0.003204,-0.008126,0.004724,,GNES
+n0reps,N0_r03,N0 r03,CBraMod,band,audited,5,0.49241,,theta,False,abstained (nothing planted),0.000288,-0.003311,0.005531,,GNES
+n0reps,N0_r03,N0 r03,REVE,band,audited,5,0.494837,,delta,False,abstained (nothing planted),-0.000526,-0.004563,0.007555,,GNES
+n0reps,N0_r03,N0 r03,DIVER,band,audited,5,0.491171,,beta,False,abstained (nothing planted),0.006836,-0.005106,0.021818,,GNES
+n0reps,N0_r03,N0 r03,EEGPT,band,audited,5,0.504213,,delta,False,abstained (nothing planted),0.004763,-0.003632,0.01339,,GNES
+n0reps,N0_r03,N0 r03,CBraMod,region,audited,5,0.49241,,Parietal,False,abstained (nothing planted),0.003751,-0.004278,0.009664,,GNES
+n0reps,N0_r03,N0 r03,REVE,region,audited,5,0.494837,,Occipital,False,abstained (nothing planted),-0.003195,-0.008487,0.003477,,GNES
+n0reps,N0_r03,N0 r03,DIVER,region,audited,5,0.491171,,Frontal,False,abstained (nothing planted),0.003165,-0.003654,0.009624,,GES
+n0reps,N0_r03,N0 r03,EEGPT,region,audited,5,0.504213,,Temporal,False,abstained (nothing planted),0.00111,-0.003877,0.007802,,GNES
+n0reps,N0_r04,N0 r04,CBraMod,band,audited,5,0.512785,,theta,False,abstained (nothing planted),0.001305,-0.004462,0.009187,,GNES
+n0reps,N0_r04,N0 r04,REVE,band,audited,5,0.508731,,delta,False,abstained (nothing planted),0.001229,-0.003991,0.00857,,GNES
+n0reps,N0_r04,N0 r04,DIVER,band,audited,5,0.501131,,beta,False,abstained (nothing planted),-0.003267,-0.011994,0.00975,,GNES
+n0reps,N0_r04,N0 r04,EEGPT,band,audited,5,0.50002,,theta,False,abstained (nothing planted),-0.000681,-0.006684,0.005105,,GNES
+n0reps,N0_r04,N0 r04,CBraMod,region,audited,5,0.512785,,Temporal,False,abstained (nothing planted),0.000409,-0.006642,0.011797,,GNES
+n0reps,N0_r04,N0 r04,REVE,region,audited,5,0.508731,,Frontal,False,abstained (nothing planted),0.001569,-0.004581,0.009603,,GNES
+n0reps,N0_r04,N0 r04,DIVER,region,audited,5,0.501131,,Frontal,False,abstained (nothing planted),-0.004509,-0.010859,0.005235,,GNES
+n0reps,N0_r04,N0 r04,EEGPT,region,audited,5,0.50002,,Parietal,False,abstained (nothing planted),0.000561,-0.004447,0.006698,,GNES
+n0reps,N0_r05,N0 r05,CBraMod,band,audited,5,0.507753,,alpha,False,abstained (nothing planted),-0.000665,-0.008681,0.013955,,GNES
+n0reps,N0_r05,N0 r05,REVE,band,audited,5,0.504605,,delta,False,abstained (nothing planted),-0.00302,-0.00829,0.005659,,GNES
+n0reps,N0_r05,N0 r05,DIVER,band,audited,5,0.490314,,delta,False,abstained (nothing planted),-0.003336,-0.009841,0.007532,,GNES
+n0reps,N0_r05,N0 r05,EEGPT,band,audited,5,0.496069,,alpha,False,abstained (nothing planted),-0.000598,-0.003927,0.005082,,GNES
+n0reps,N0_r05,N0 r05,CBraMod,region,audited,5,0.507753,,Frontal,False,abstained (nothing planted),-0.001088,-0.01142,0.014691,,GNES
+n0reps,N0_r05,N0 r05,REVE,region,audited,5,0.504605,,Parietal,False,abstained (nothing planted),-0.00063,-0.007194,0.008019,,GNES
+n0reps,N0_r05,N0 r05,DIVER,region,audited,5,0.490314,,Frontal,False,abstained (nothing planted),1.2e-05,-0.004322,0.006612,,GNES
+n0reps,N0_r05,N0 r05,EEGPT,region,audited,5,0.496069,,Central,False,abstained (nothing planted),0.001243,-0.003487,0.006066,,GNES
+n0reps,N0_r06,N0 r06,CBraMod,band,audited,5,0.504101,,alpha,False,abstained (nothing planted),-0.001955,-0.00629,0.006108,,GNES
+n0reps,N0_r06,N0 r06,REVE,band,audited,4,0.493956,,alpha,False,abstained (nothing planted),0.000535,-0.007495,0.004736,,GNES
+n0reps,N0_r06,N0 r06,DIVER,band,audited,5,0.502201,,alpha,False,abstained (nothing planted),-0.000977,-0.009689,0.010088,,GNES
+n0reps,N0_r06,N0 r06,EEGPT,band,audited,5,0.502438,,delta,False,abstained (nothing planted),0.001609,-0.004539,0.010598,,GNES
+n0reps,N0_r06,N0 r06,CBraMod,region,audited,5,0.504101,,Frontal,False,abstained (nothing planted),0.007939,-0.00557,0.018369,,GES
+n0reps,N0_r06,N0 r06,REVE,region,audited,4,0.493956,,Occipital,False,abstained (nothing planted),-0.002946,-0.009468,0.006361,,GNES
+n0reps,N0_r06,N0 r06,DIVER,region,audited,5,0.502201,,Occipital,False,abstained (nothing planted),0.001921,-0.002105,0.00625,,GNES
+n0reps,N0_r06,N0 r06,EEGPT,region,audited,5,0.502438,,Frontal,False,abstained (nothing planted),-0.000149,-0.005158,0.008363,,GNES
+n0reps,N0_r07,N0 r07,CBraMod,band,audited,5,0.49959,,alpha,False,abstained (nothing planted),-0.000143,-0.006385,0.011483,,GNES
+n0reps,N0_r07,N0 r07,REVE,band,audited,5,0.495345,,theta,False,abstained (nothing planted),-0.000965,-0.004792,0.003507,,GNES
+n0reps,N0_r07,N0 r07,DIVER,band,audited,5,0.49898,,delta,False,abstained (nothing planted),0.001015,-0.008305,0.01204,,GNES
+n0reps,N0_r07,N0 r07,EEGPT,band,audited,5,0.497986,,theta,False,abstained (nothing planted),-0.001761,-0.004686,0.003126,,GNES
+n0reps,N0_r07,N0 r07,CBraMod,region,audited,5,0.49959,,Parietal,False,abstained (nothing planted),-0.001167,-0.00649,0.005382,,GNES
+n0reps,N0_r07,N0 r07,REVE,region,audited,5,0.495345,,Occipital,False,abstained (nothing planted),-0.003739,-0.009803,0.00113,,GNES
+n0reps,N0_r07,N0 r07,DIVER,region,audited,5,0.49898,,Temporal,False,abstained (nothing planted),-0.001085,-0.00463,0.004229,,GNES
+n0reps,N0_r07,N0 r07,EEGPT,region,audited,5,0.497986,,Central,False,abstained (nothing planted),4.3e-05,-0.004113,0.005405,,GNES
+n0reps,N0_r08,N0 r08,CBraMod,band,audited,5,0.483502,,alpha,False,abstained (nothing planted),-0.002737,-0.01264,0.014487,,GNES
+n0reps,N0_r08,N0 r08,REVE,band,audited,4,0.479851,,alpha,False,abstained (nothing planted),0.001407,-0.002999,0.004937,,GNES
+n0reps,N0_r08,N0 r08,DIVER,band,audited,5,0.480545,,theta,False,abstained (nothing planted),-0.003146,-0.01058,0.003847,,GNES
+n0reps,N0_r08,N0 r08,EEGPT,band,audited,5,0.50074,,delta,False,abstained (nothing planted),0.002356,-0.003333,0.009913,,GNES
+n0reps,N0_r08,N0 r08,CBraMod,region,audited,5,0.483502,,Temporal,False,abstained (nothing planted),0.000962,-0.008957,0.009054,,GNES
+n0reps,N0_r08,N0 r08,REVE,region,audited,4,0.479851,,Occipital,False,abstained (nothing planted),-0.001563,-0.005578,0.00384,,GNES
+n0reps,N0_r08,N0 r08,DIVER,region,audited,5,0.480545,,Temporal,False,abstained (nothing planted),0.000309,-0.00383,0.006485,,GNES
+n0reps,N0_r08,N0 r08,EEGPT,region,audited,5,0.50074,,Occipital,False,abstained (nothing planted),0.003993,-0.005739,0.011384,,GNES
+n0reps,N0_r09,N0 r09,CBraMod,band,audited,5,0.500209,,alpha,False,abstained (nothing planted),0.001818,-0.004852,0.010586,,GNES
+n0reps,N0_r09,N0 r09,REVE,band,audited,5,0.497419,,theta,False,abstained (nothing planted),0.003484,-0.003492,0.011365,,GNES
+n0reps,N0_r09,N0 r09,DIVER,band,audited,5,0.501343,,alpha,False,abstained (nothing planted),-0.000981,-0.007619,0.00757,,GNES
+n0reps,N0_r09,N0 r09,EEGPT,band,audited,5,0.49704,,beta,False,abstained (nothing planted),0.00123,-0.003135,0.006615,,GNES
+n0reps,N0_r09,N0 r09,CBraMod,region,audited,5,0.500209,,Central,False,abstained (nothing planted),-0.00217,-0.006504,0.004983,,GNES
+n0reps,N0_r09,N0 r09,REVE,region,audited,5,0.497419,,Frontal,False,abstained (nothing planted),0.002878,-0.003946,0.013056,,GNES
+n0reps,N0_r09,N0 r09,DIVER,region,audited,5,0.501343,,Occipital,False,abstained (nothing planted),0.002351,-0.004241,0.006736,,GES
+n0reps,N0_r09,N0 r09,EEGPT,region,audited,5,0.49704,,Occipital,False,abstained (nothing planted),-0.002621,-0.007168,0.003431,,GNES
+n0reps,N0_r10,N0 r10,CBraMod,band,audited,5,0.509587,,alpha,False,abstained (nothing planted),0.001778,-0.006206,0.015138,,GNES
+n0reps,N0_r10,N0 r10,REVE,band,audited,5,0.49487,,alpha,False,abstained (nothing planted),-0.002881,-0.008495,0.003997,,GNES
+n0reps,N0_r10,N0 r10,DIVER,band,audited,5,0.496707,,beta,False,abstained (nothing planted),-0.001098,-0.008993,0.00807,,GNES
+n0reps,N0_r10,N0 r10,EEGPT,band,audited,5,0.495137,,gamma,False,abstained (nothing planted),-0.002142,-0.005681,0.002294,,GNES
+n0reps,N0_r10,N0 r10,CBraMod,region,audited,5,0.509587,,Occipital,False,abstained (nothing planted),-0.000861,-0.008383,0.007036,,GNES
+n0reps,N0_r10,N0 r10,REVE,region,audited,5,0.49487,,Parietal,False,abstained (nothing planted),0.00341,-0.005866,0.012894,,GNES
+n0reps,N0_r10,N0 r10,DIVER,region,audited,5,0.496707,,Parietal,False,abstained (nothing planted),-0.001097,-0.005697,0.005213,,GNES
+n0reps,N0_r10,N0 r10,EEGPT,region,audited,5,0.495137,,Occipital,False,abstained (nothing planted),0.000763,-0.003696,0.007071,,GNES

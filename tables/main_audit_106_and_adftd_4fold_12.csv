@@ -1,0 +1,119 @@
+cohort_block,dataset,model,regime,axis,n_seeds,base_macro_auroc,modal_top1,heldout_drop,ci95_low,ci95_high,modal_cpss,p_relabel_200,p_relabel_2000,decision,failed_criteria,pass_holm_cohort,study_106_bh_fdr_q,escalation_12_bh_fdr_q,pass_replacement,pass_both_crosschecks,heldout_effect_le_null_p95
+main_106,PhysioNet-MI,CBraMod,Full fine-tuning,band,5,0.838832,delta,0.12126,0.088989,0.149538,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,CBraMod,Full fine-tuning,region,5,0.838832,Frontal,0.076329,0.059062,0.092878,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,CBraMod,Linear probe,band,5,0.781877,delta,0.114301,0.089932,0.139672,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,CBraMod,Linear probe,region,5,0.781877,Frontal,0.064819,0.042801,0.081549,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,DIVER,Full fine-tuning,band,5,0.877911,delta,0.134856,0.105868,0.16152,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,DIVER,Full fine-tuning,region,5,0.877911,Frontal,0.059613,0.038465,0.077072,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,DIVER,Linear probe,band,5,0.774926,delta,0.075893,0.063066,0.090412,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,DIVER,Linear probe,region,5,0.774926,Frontal,0.019163,0.006239,0.035422,0.8,0.079602,0.082459,abstain,NS,,,,,,
+main_106,PhysioNet-MI,REVE,Full fine-tuning,band,5,0.839202,delta,0.107993,0.084003,0.129395,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,REVE,Full fine-tuning,region,5,0.839202,Frontal,0.116577,0.082586,0.144587,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,REVE,Linear probe,band,5,0.819261,delta,0.088561,0.067553,0.109007,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,PhysioNet-MI,REVE,Linear probe,region,5,0.819261,Frontal,0.089122,0.055678,0.11614,0.9175,0.024876,0.012494,supported,,True,0.020693,,False,False,False
+main_106,CAUEEG,CBraMod,Full fine-tuning,band,5,0.718423,beta,0.121546,0.057086,0.17769,0.975,0.014925,0.004998,supported,,False,0.008829,,False,False,False
+main_106,CAUEEG,CBraMod,Full fine-tuning,region,5,0.718423,Temporal,0.218017,0.143481,0.27835,0.965,0.004975,0.002499,supported,,True,0.005297,,True,True,False
+main_106,CAUEEG,CBraMod,Linear probe,band,5,0.668299,beta,0.049277,-0.003779,0.092584,0.8775,0.034826,0.033483,consistent,ES,,,,,,
+main_106,CAUEEG,CBraMod,Linear probe,region,5,0.668299,Frontal,0.027185,-0.032084,0.079553,0.92,0.024876,0.016992,consistent,E,,,,,,
+main_106,CAUEEG,DIVER,Full fine-tuning,band,5,0.662957,beta,0.091276,0.036371,0.133517,0.9225,0.0199,0.013993,supported,,False,0.022819,,False,False,False
+main_106,CAUEEG,DIVER,Full fine-tuning,region,5,0.662957,Frontal,0.006586,-0.037679,0.053981,0.7225,0.154229,0.142929,abstain,NES,,,,,,
+main_106,CAUEEG,DIVER,Linear probe,band,5,0.726478,beta,0.089221,0.036999,0.124413,0.9825,0.004975,0.001499,supported,,True,0.003455,,False,False,True
+main_106,CAUEEG,DIVER,Linear probe,region,5,0.726478,Parietal,0.029916,0.000409,0.071974,0.4925,0.60199,0.681659,abstain,NS,,,,,,
+main_106,CAUEEG,REVE,Linear probe,band,5,0.734663,theta,0.034246,0.008482,0.069772,0.53,0.58209,0.601199,abstain,NS,,,,,,
+main_106,CAUEEG,REVE,Linear probe,region,5,0.734663,Parietal,0.056019,-0.001467,0.118674,0.4125,0.835821,0.827586,abstain,NES,,,,,,
+main_106,CAUEEG,EEGPT,Full fine-tuning,band,5,0.735146,beta,0.060156,0.026975,0.09603,0.7225,0.134328,0.158921,abstain,NS,,,,,,
+main_106,CAUEEG,EEGPT,Full fine-tuning,region,5,0.735146,Frontal,0.029795,0.010418,0.057045,0.4225,0.691542,0.726137,abstain,NS,,,,,,
+main_106,CAUEEG,EEGPT,Linear probe,band,5,0.755848,theta,0.037123,0.004912,0.080872,0.55,0.492537,0.528236,abstain,NS,,,,,,
+main_106,CAUEEG,EEGPT,Linear probe,region,5,0.755848,Temporal,0.09397,0.020727,0.149256,0.9975,0.00995,0.001,supported,,True,0.002464,,False,False,True
+main_106,ADFTD,CBraMod,Full fine-tuning,band,5,0.586947,beta,0.035798,-0.043141,0.139853,0.56,0.437811,0.431284,abstain,NES,,,,,,
+main_106,ADFTD,CBraMod,Full fine-tuning,region,5,0.586947,Occipital,0.093712,-0.046836,0.233635,0.89,0.014925,0.025987,consistent,ES,,,,,,
+main_106,ADFTD,CBraMod,Linear probe,band,5,0.563367,alpha,0.052958,-0.028876,0.096756,0.9475,0.004975,0.010995,consistent,E,,,,,,
+main_106,ADFTD,CBraMod,Linear probe,region,5,0.563367,Occipital,0.027608,-0.062731,0.064405,0.9025,0.00995,0.01949,consistent,E,,,,,,
+main_106,ADFTD,DIVER,Full fine-tuning,band,5,0.66569,alpha,0.025619,-0.034253,0.111636,0.515,0.393035,0.434283,abstain,NES,,,,,,
+main_106,ADFTD,DIVER,Full fine-tuning,region,5,0.66569,Occipital,0.018595,-0.065044,0.091796,0.75,0.129353,0.116942,abstain,NES,,,,,,
+main_106,ADFTD,DIVER,Linear probe,band,5,0.589559,beta,0.110569,-0.006303,0.200428,0.985,0.00995,0.003498,consistent,E,,,,,,
+main_106,ADFTD,DIVER,Linear probe,region,5,0.589559,Occipital,-0.008,-0.075531,0.069964,0.505,0.338308,0.350825,abstain,NES,,,,,,
+main_106,ADFTD,REVE,Full fine-tuning,band,4,0.602536,beta,0.064926,0.004523,0.097288,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,True
+main_106,ADFTD,REVE,Full fine-tuning,region,4,0.602536,Temporal,-0.011162,-0.066115,0.054288,0.6175,0.238806,0.221889,abstain,NES,,,,,,
+main_106,ADFTD,REVE,Linear probe,band,5,0.605014,theta,-0.004785,-0.033607,0.054333,0.415,0.781095,0.784608,abstain,NES,,,,,,
+main_106,ADFTD,REVE,Linear probe,region,5,0.605014,Frontal,-0.018407,-0.040384,0.031616,0.37,0.641791,0.664168,abstain,NES,,,,,,
+main_106,ADFTD,EEGPT,Full fine-tuning,band,5,0.588096,alpha,0.021138,-0.041944,0.096332,0.685,0.18408,0.185407,abstain,NES,,,,,,
+main_106,ADFTD,EEGPT,Full fine-tuning,region,5,0.588096,Temporal,0.002565,-0.021731,0.032865,0.58,0.338308,0.349825,abstain,NES,,,,,,
+main_106,ADFTD,EEGPT,Linear probe,band,5,0.590234,alpha,-0.005495,-0.053723,0.071653,0.54,0.512438,0.508246,abstain,NES,,,,,,
+main_106,ADFTD,EEGPT,Linear probe,region,5,0.590234,Occipital,0.008545,-0.073637,0.111795,0.64,0.273632,0.273863,abstain,NES,,,,,,
+main_106,FACED,CBraMod,Full fine-tuning,band,5,0.879489,delta,0.118919,0.107415,0.131234,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,CBraMod,Full fine-tuning,region,5,0.879489,Frontal,0.033318,0.023487,0.041172,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,CBraMod,Linear probe,band,5,0.717119,delta,0.05378,0.04455,0.063549,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,CBraMod,Linear probe,region,5,0.717119,Frontal,0.037999,0.029308,0.048916,0.575,0.323383,0.349325,abstain,NS,,,,,,
+main_106,FACED,DIVER,Full fine-tuning,band,5,0.867991,delta,0.14441,0.131312,0.156922,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,DIVER,Full fine-tuning,region,5,0.867991,Frontal,0.040842,0.034958,0.046088,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,DIVER,Linear probe,band,5,0.748085,delta,0.079745,0.071886,0.088953,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,DIVER,Linear probe,region,5,0.748085,Frontal,0.037998,0.030496,0.043183,1.0,0.004975,0.001,supported,,True,0.002464,,True,True,False
+main_106,FACED,REVE,Full fine-tuning,band,5,0.80826,delta,0.103359,0.09323,0.112908,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,REVE,Full fine-tuning,region,5,0.80826,Frontal,0.099836,0.082647,0.11758,1.0,0.004975,0.001,supported,,True,0.002464,,True,True,False
+main_106,FACED,REVE,Linear probe,band,5,0.775165,delta,0.080285,0.069997,0.088457,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,REVE,Linear probe,region,5,0.775165,Frontal,0.091618,0.072867,0.109057,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,True
+main_106,FACED,EEGPT,Full fine-tuning,band,5,0.624468,delta,0.052641,0.044571,0.061297,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,EEGPT,Full fine-tuning,region,5,0.624468,Frontal,0.040351,0.031986,0.048476,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,EEGPT,Linear probe,band,5,0.658619,delta,0.042413,0.034718,0.051352,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,FACED,EEGPT,Linear probe,region,5,0.658619,Central,0.054636,0.042318,0.062777,0.96,0.00995,0.001999,supported,,True,0.004508,,False,False,True
+main_106,Mumtaz2016,CBraMod,Full fine-tuning,band,5,0.877292,beta,0.021691,-0.01953,0.093146,0.5425,0.472637,0.485757,abstain,NES,,,,,,
+main_106,Mumtaz2016,CBraMod,Full fine-tuning,region,5,0.877292,Frontal,0.027977,-0.008985,0.065817,0.6725,0.208955,0.206397,abstain,NES,,,,,,
+main_106,Mumtaz2016,CBraMod,Linear probe,band,5,0.72874,beta,0.067245,0.024747,0.103552,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,False
+main_106,Mumtaz2016,CBraMod,Linear probe,region,5,0.72874,Frontal,0.054247,0.030148,0.074669,0.9925,0.004975,0.001499,supported,,True,0.003455,,False,False,False
+main_106,Mumtaz2016,DIVER,Full fine-tuning,band,5,0.908574,delta,0.100012,0.01284,0.162808,0.995,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,Mumtaz2016,DIVER,Full fine-tuning,region,5,0.908574,Frontal,0.004119,-0.005811,0.022616,0.585,0.427861,0.411294,abstain,NES,,,,,,
+main_106,Mumtaz2016,DIVER,Linear probe,band,5,0.931309,gamma,0.089945,0.032951,0.183819,0.705,0.149254,0.169915,abstain,NS,,,,,,
+main_106,Mumtaz2016,DIVER,Linear probe,region,5,0.931309,Frontal,-0.001967,-0.020638,0.035334,0.55,0.467662,0.470265,abstain,NES,,,,,,
+main_106,Mumtaz2016,REVE,Full fine-tuning,band,5,0.925503,delta,0.113059,0.026584,0.182177,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,Mumtaz2016,REVE,Full fine-tuning,region,5,0.925503,Frontal,0.092878,0.045805,0.142977,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,False
+main_106,Mumtaz2016,REVE,Linear probe,band,5,0.953097,delta,0.154399,0.066217,0.237307,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,Mumtaz2016,REVE,Linear probe,region,5,0.953097,Frontal,0.081831,0.025,0.135337,0.9925,0.004975,0.0005,supported,,True,0.001432,,False,False,False
+main_106,Mumtaz2016,EEGPT,Full fine-tuning,band,5,0.882604,beta,0.165365,0.062053,0.243134,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,False
+main_106,Mumtaz2016,EEGPT,Full fine-tuning,region,5,0.882604,Frontal,0.071173,0.042731,0.098515,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,Mumtaz2016,EEGPT,Linear probe,band,5,0.876602,beta,0.060303,-0.005999,0.136508,0.8175,0.049751,0.066467,consistent,ES,,,,,,
+main_106,Mumtaz2016,EEGPT,Linear probe,region,5,0.876602,Frontal,0.081834,0.005029,0.150039,0.985,0.014925,0.003498,supported,,True,0.006622,,True,True,True
+main_106,MentalArithmetic,CBraMod,Full fine-tuning,band,5,0.72901,delta,0.033049,4.2e-05,0.073578,0.665,0.313433,0.226387,abstain,NS,,,,,,
+main_106,MentalArithmetic,CBraMod,Full fine-tuning,region,5,0.72901,Frontal,0.12441,0.041517,0.178365,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,MentalArithmetic,CBraMod,Linear probe,band,5,0.691717,delta,0.008627,-0.011173,0.046422,0.5725,0.467662,0.46027,abstain,NES,,,,,,
+main_106,MentalArithmetic,CBraMod,Linear probe,region,5,0.691717,Frontal,0.133755,0.060526,0.187081,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,MentalArithmetic,DIVER,Full fine-tuning,band,5,0.753874,delta,0.042585,0.002324,0.089081,0.78,0.084577,0.07996,abstain,NS,,,,,,
+main_106,MentalArithmetic,DIVER,Full fine-tuning,region,5,0.753874,Frontal,0.024491,-0.021075,0.086084,0.65,0.208955,0.247376,abstain,NES,,,,,,
+main_106,MentalArithmetic,DIVER,Linear probe,band,5,0.790328,delta,0.020789,8.4e-05,0.054928,0.5975,0.353234,0.331334,abstain,NS,,,,,,
+main_106,MentalArithmetic,DIVER,Linear probe,region,5,0.790328,Frontal,0.120963,0.067175,0.163553,1.0,0.004975,0.0005,supported,,True,0.001432,,True,True,False
+main_106,MentalArithmetic,REVE,Full fine-tuning,band,5,0.707682,delta,0.04932,0.009015,0.082822,0.87,0.044776,0.028986,consistent,S,,,,,,
+main_106,MentalArithmetic,REVE,Full fine-tuning,region,5,0.707682,Frontal,0.071728,0.025935,0.115821,0.83,0.049751,0.033483,consistent,S,,,,,,
+main_106,MentalArithmetic,REVE,Linear probe,band,5,0.725992,delta,0.024373,-0.007187,0.069113,0.6075,0.308458,0.343328,abstain,NES,,,,,,
+main_106,MentalArithmetic,REVE,Linear probe,region,5,0.725992,Frontal,0.092823,0.021102,0.147817,0.9225,0.0199,0.005997,supported,,False,0.010421,,True,False,True
+main_106,MentalArithmetic,EEGPT,Full fine-tuning,band,5,0.546757,alpha,0.041873,0.002005,0.06722,1.0,0.004975,0.0005,abstain,G,,,,,,
+main_106,MentalArithmetic,EEGPT,Full fine-tuning,region,5,0.546757,Parietal,0.004516,-0.003195,0.012896,0.5075,0.467662,0.496752,abstain,GNES,,,,,,
+main_106,MentalArithmetic,EEGPT,Linear probe,band,5,0.633993,delta,-0.010883,-0.02275,0.016023,0.2925,0.9801,0.965517,abstain,NES,,,,,,
+main_106,MentalArithmetic,EEGPT,Linear probe,region,5,0.633993,Frontal,0.088997,0.035412,0.130882,0.9375,0.00995,0.008996,supported,,False,0.015379,,False,False,True
+main_106,ISRUC,CBraMod,Full fine-tuning,band,5,0.950507,delta,0.380592,0.363766,0.406582,1.0,0.004975,0.003998,supported,,True,0.007307,,True,True,False
+main_106,ISRUC,CBraMod,Full fine-tuning,region,5,0.950507,F3,0.084308,0.055426,0.096069,1.0,0.004975,0.001,supported,,True,0.002464,,False,False,False
+main_106,ISRUC,CBraMod,Linear probe,band,5,0.81659,beta,0.04205,0.018666,0.061235,0.9575,0.004975,0.002999,supported,,True,0.006112,,False,False,True
+main_106,ISRUC,CBraMod,Linear probe,region,5,0.81659,O2,0.042435,0.033812,0.051784,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,True
+main_106,ISRUC,DIVER,Full fine-tuning,band,5,0.921173,delta,0.337708,0.323786,0.356871,1.0,0.004975,0.003498,supported,,True,0.006622,,True,True,False
+main_106,ISRUC,DIVER,Full fine-tuning,region,5,0.921173,C3,0.040005,0.028219,0.048121,0.9875,0.004975,0.001,supported,,True,0.002464,,False,False,False
+main_106,ISRUC,DIVER,Linear probe,band,5,0.951031,delta,0.148036,0.128373,0.167622,1.0,0.004975,0.002499,supported,,True,0.005297,,True,True,True
+main_106,ISRUC,DIVER,Linear probe,region,5,0.951031,C3,0.024086,0.012555,0.032006,0.8975,0.004975,0.004498,consistent,S,,,,,,
+main_106,ISRUC,REVE,Full fine-tuning,band,5,0.958028,delta,0.284876,0.269171,0.30569,1.0,0.004975,0.002999,supported,,True,0.006112,,True,True,False
+main_106,ISRUC,REVE,Full fine-tuning,region,5,0.958028,O2,0.059481,0.025957,0.084383,0.995,0.004975,0.001,supported,,True,0.002464,,False,False,False
+main_106,ISRUC,REVE,Linear probe,band,5,0.933975,delta,0.154984,0.137276,0.174146,1.0,0.004975,0.001499,supported,,True,0.003455,,True,True,True
+main_106,ISRUC,REVE,Linear probe,region,5,0.933975,F3,0.024506,0.014517,0.029153,0.9425,0.004975,0.003998,supported,,True,0.007307,,False,False,True
+main_106,ISRUC,EEGPT,Full fine-tuning,band,5,0.949051,delta,0.228981,0.180959,0.266611,0.9925,0.00995,0.002499,supported,,True,0.005297,,True,True,False
+main_106,ISRUC,EEGPT,Full fine-tuning,region,5,0.949051,F3,0.009272,0.005197,0.015063,0.395,0.61194,0.607196,abstain,NS,,,,,,
+main_106,ISRUC,EEGPT,Linear probe,band,5,0.95326,delta,0.251738,0.218461,0.287082,1.0,0.00995,0.003498,supported,,True,0.006622,,True,True,False
+main_106,ISRUC,EEGPT,Linear probe,region,5,0.95326,O2,0.07377,0.055956,0.088518,1.0,0.004975,0.0005,supported,,True,0.001432,,False,False,True
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",CBraMod,Full fine-tuning,band,4,0.662864,beta,0.076151,0.027847,0.127052,0.7675,0.104478,0.101949,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",CBraMod,Full fine-tuning,region,4,0.662864,Temporal,0.066999,0.025471,0.130449,0.44,0.860697,0.817591,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",CBraMod,Linear probe,band,3,0.61247,alpha,0.073506,0.037806,0.099955,1.0,0.004975,0.0005,supported,,True,,0.002999,True,True,False
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",CBraMod,Linear probe,region,3,0.61247,Occipital,0.046978,0.009738,0.069946,0.9225,0.004975,0.011494,supported,,False,,0.034483,False,False,False
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",DIVER,Full fine-tuning,band,5,0.694743,alpha,0.049352,0.010758,0.095098,0.6625,0.218905,0.212894,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",DIVER,Full fine-tuning,region,5,0.694743,Occipital,0.068605,0.006885,0.102819,0.99,0.004975,0.0005,supported,,True,,0.002999,True,True,False
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",DIVER,Linear probe,band,5,0.652778,beta,0.062493,-0.00027,0.117093,0.9425,0.00995,0.008496,consistent,E,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",DIVER,Linear probe,region,5,0.652778,Occipital,0.029588,-0.002848,0.070677,0.55,0.402985,0.436782,abstain,NES,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",REVE,Full fine-tuning,band,5,0.687836,beta,0.028065,0.008116,0.058537,0.5075,0.691542,0.631684,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",REVE,Full fine-tuning,region,5,0.687836,Frontal,0.053194,0.008147,0.110283,0.56,0.452736,0.451774,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",REVE,Linear probe,band,5,0.679636,alpha,0.028481,0.006213,0.064063,0.5675,0.328358,0.382809,abstain,NS,,,,,,
+adftd_4fold_88subj,"ADFTD (4-fold, n=88)",REVE,Linear probe,region,5,0.679636,Frontal,0.117445,0.044501,0.186974,0.765,0.089552,0.104448,abstain,NS,,,,,,
